@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bộ sưu tập | Fashion Studio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html" style="letter-spacing: 2px;">
+        <img src="images/logo.png" alt="FashionStudio" style="height:36px; margin-right:10px;">
+        FASHION<span class="text-danger">STUDIO</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto fw-semibold">
+          <li class="nav-item"><a class="nav-link" href="index.html">Trang chủ</a></li>
+          <li class="nav-item"><a class="nav-link active" href="product-list.html">Bộ sưu tập</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html">Liên hệ</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="py-5 bg-light border-bottom">
+    <div class="container">
+      <h1 class="h3 mb-1 fw-bold">Bộ sưu tập</h1>
+      <p class="text-muted small mb-0">Tổng hợp sản phẩm hiện có — click "Chi tiết" để xem từng sản phẩm.</p>
+    </div>
+  </header>
+
+  <main class="container my-5">
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card border-0 product-card shadow-sm h-100">
+          <img src="images/ao-so-mi.jpg" class="card-img-top rounded-0" alt="Áo sơ mi">
+          <div class="card-body px-0">
+            <p class="text-muted small mb-1 text-uppercase">Áo Nữ</p>
+            <h5 class="card-title h6 fw-bold">Áo Sơ Mi Lụa</h5>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+              <span class="text-danger fw-bold">850.000đ</span>
+              <a href="product-detail.html?id=ao-so-mi" class="text-dark text-decoration-none border-bottom border-dark small fw-bold">Chi tiết</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card border-0 product-card shadow-sm h-100">
+          <img src="images/vay-nu.jpg" class="card-img-top rounded-0" alt="Váy Nữ">
+          <div class="card-body px-0">
+            <p class="text-muted small mb-1 text-uppercase">Thời trang nữ</p>
+            <h5 class="card-title h6 fw-bold">Váy Maxi Mùa Hè</h5>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+              <span class="text-danger fw-bold">1.200.000đ</span>
+              <a href="product-detail.html?id=vay-nu" class="text-dark text-decoration-none border-bottom border-dark small fw-bold">Chi tiết</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card border-0 product-card shadow-sm h-100">
+          <img src="images/quan-jeans.jpg" class="card-img-top rounded-0" alt="Quần Jeans">
+          <div class="card-body px-0">
+            <p class="text-muted small mb-1 text-uppercase">Denim</p>
+            <h5 class="card-title h6 fw-bold">Quần Jeans Slim-fit</h5>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+              <span class="text-danger fw-bold">690.000đ</span>
+              <a href="product-detail.html?id=quan-jeans" class="text-dark text-decoration-none border-bottom border-dark small fw-bold">Chi tiết</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-dark text-white text-center py-4">
+    <div class="container">
+      <p class="small mb-0">&copy; 2026 FASHION STUDIO</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi tiết sản phẩm | Fashion Studio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .product-main-img {
+            width: 100%;
+            height: 600px;
+            object-fit: cover;
+        }
+        .thumb-img {
+            width: 80px;
+            height: 100px;
+            object-fit: cover;
+            cursor: pointer;
+            border: 1px solid transparent;
+            transition: 0.3s;
+        }
+        .thumb-img:hover {
+            border-color: #333;
+        }
+        /* Style cho nút chọn Size chuyên nghiệp */
+        .btn-check:checked + .btn-outline-dark {
+            background-color: #000;
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html" style="letter-spacing: 2px;">
+                FASHION<span class="text-danger">STUDIO</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto fw-semibold">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Trang chủ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Bộ sưu tập</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Liên hệ</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="row g-5">
+            
+            <div class="col-lg-7">
+                <div class="row">
+                    <div class="col-12 mb-3">
+                        <img id="mainProductImg" src="./images/ao-so-mi.jpg" alt="Sản phẩm chính" class="product-main-img shadow-sm rounded">
+                    </div>
+                    <div class="col-12 d-flex gap-2">
+                        <img src="./images/ao-so-mi.jpg" class="thumb-img border rounded" data-key="ao-so-mi" alt="thumb ao so mi">
+                        <img src="./images/vay-nu.jpg" class="thumb-img border rounded" data-key="vay-nu" alt="thumb vay nu">
+                        <img src="./images/quan-jeans.jpg" class="thumb-img border rounded" data-key="quan-jeans" alt="thumb quan jeans">
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-5">
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb mb-2 small text-uppercase">
+                        <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none text-muted">Trang chủ</a></li>
+                        <li class="breadcrumb-item active">Áo Nữ</li>
+                    </ol>
+                </nav>
+
+                <!-- Nút quay lại về trang chủ -->
+                <a href="index.html" class="btn btn-outline-secondary btn-sm mb-3">
+                    ← Quay lại
+                </a>
+
+                <h1 class="fw-bold mb-3">Áo Sơ Mi Lụa</h1>
+                <h3 class="text-danger fw-bold mb-4">850.000đ</h3>
+                
+                <div class="mb-4">
+                    <h6 class="fw-bold">Mô tả sản phẩm:</h6>
+                    <p class="text-muted">
+                        Thiết kế tinh tế từ chất liệu lụa cao cấp, mang lại cảm giác thoáng mát và sang trọng. 
+                        Sản phẩm nằm trong bộ sưu tập mới nhất năm 2026 của Fashion Studio.
+                    </p>
+                </div>
+
+                <hr>
+
+                <div class="my-4">
+                    <p class="fw-bold mb-2 text-uppercase">Chọn kích thước:</p>
+                    <div class="btn-group" role="group">
+                        <input type="radio" class="btn-check" name="size" id="sizeS" autocomplete="off">
+                        <label class="btn btn-outline-dark rounded-0 px-4" for="sizeS">S</label>
+
+                        <input type="radio" class="btn-check" name="size" id="sizeM" autocomplete="off" checked>
+                        <label class="btn btn-outline-dark rounded-0 px-4" for="sizeM">M</label>
+
+                        <input type="radio" class="btn-check" name="size" id="sizeL" autocomplete="off">
+                        <label class="btn btn-outline-dark rounded-0 px-4" for="sizeL">L</label>
+
+                        <input type="radio" class="btn-check" name="size" id="sizeXL" autocomplete="off">
+                        <label class="btn btn-outline-dark rounded-0 px-4" for="sizeXL">XL</label>
+                    </div>
+                </div>
+
+                <div class="d-grid gap-2 mb-4">
+                    <button class="btn btn-outline-dark btn-lg rounded-0 fw-bold py-3 text-uppercase">Thêm vào giỏ hàng</button>
+                    <button class="btn btn-dark btn-lg rounded-0 fw-bold py-3 text-uppercase">Mua ngay</button>
+                </div>
+
+                <div class="bg-light p-3 border-start border-3 border-dark">
+                    <div class="d-flex mb-2 align-items-center">
+                        <span class="fs-4 me-2">📦</span>
+                        <span class="small">Giao hàng nhanh toàn quốc từ 2-3 ngày.</span>
+                    </div>
+                    <div class="d-flex align-items-center">
+                        <span class="fs-4 me-2">🛡️</span>
+                        <span class="small">Bảo hành 1 đổi 1 trong vòng 7 ngày.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mt-5 pt-5 border-top">
+            <div class="col-12 mb-4">
+                <h4 class="text-uppercase fw-bold text-center">Có thể bạn quan tâm</h4>
+            </div>
+            
+            <div class="col-md-3 col-6 mb-4">
+                <div class="card border-0 shadow-sm h-100">
+                    <img src="./images/quan-jeans.jpg" class="card-img-top rounded-0" style="height: 250px; object-fit: cover;">
+                    <div class="card-body text-center px-0">
+                        <h6 class="fw-bold mb-1">Quần Jeans Slim-fit</h6>
+                        <p class="text-danger small fw-bold">690.000đ</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-6 mb-4">
+                <div class="card border-0 shadow-sm h-100">
+                    <img src="./images/vay-nu.jpg" class="card-img-top rounded-0" style="height: 250px; object-fit: cover;">
+                    <div class="card-body text-center px-0">
+                        <h6 class="fw-bold mb-1">Váy Maxi Mùa Hè</h6>
+                        <p class="text-danger small fw-bold">1.200.000đ</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-5">
+        <div class="container">
+            <p class="mb-1 fw-bold" style="letter-spacing: 1px;">&copy; 2026 FASHION STUDIO - PHÙNG NGỌC NHƯ</p>
+            <p class="text-secondary small mb-0">Thực hành Lập trình Web</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+    (function(){
+        // Bản đồ id => đường dẫn ảnh (bổ sung nếu có sản phẩm mới)
+        const images = {
+            'ao-so-mi': './images/ao-so-mi.jpg',
+            'vay-nu': './images/vay-nu.jpg',
+            'quan-jeans': './images/quan-jeans.jpg'
+        };
+
+        const params = new URLSearchParams(location.search);
+        const imgParam = params.get('img'); // có thể truyền đường dẫn ảnh
+        const idParam = params.get('id');   // hoặc truyền id mã sản phẩm
+
+        const main = document.getElementById('mainProductImg');
+        const thumbs = Array.from(document.querySelectorAll('.thumb-img'));
+
+        // Lấy src ưu tiên: id -> img -> mặc định trong HTML
+        let src = images[idParam] || imgParam || main.src;
+
+        // Chỉ cho phép ảnh trong thư mục images hoặc url http(s) để an toàn
+        if (src && !/^(\.\/)?images\//.test(src) && !/^https?:\/\//.test(src)) {
+            src = main.src;
+        }
+
+        // Set ảnh chính
+        main.src = src;
+
+        // Ẩn các thumbnail không liên quan — nếu muốn chỉ show ảnh đó
+        thumbs.forEach(t => {
+            const key = t.getAttribute('data-key') || '';
+            if (images[key] && images[key] === src) {
+                t.style.display = '';
+            } else if (t.src && t.src.includes(src.replace('./','').replace('images/',''))) {
+                t.style.display = '';
+            } else {
+                t.style.display = 'none';
+            }
+            // vẫn cho phép click thay đổi ảnh chính nếu thumb hiển thị
+            t.addEventListener('click', () => main.src = t.src);
+        });
+    })();
+    </script>
+ </body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion Studio | Phùng Ngọc Như</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+    /* Base */
+    :root{
+      --muted:#6b7280;
+      --accent:#ff6b6b;
+      --card-bg:#ffffff;
+    }
+    body{ background:#f4f6f8; color:#0f172a; font-family: "Helvetica Neue", Arial, sans-serif; }
+
+    /* HERO - dark overlay, white text, large type */
+    .hero-banner{
+        height:78vh;
+        background:
+          linear-gradient(180deg, rgba(255,255,255,0.70) 0%, rgba(255,255,255,0.55) 60%),
+          url('./images/hero-bg.jpg') center/cover;
+        display:flex;
+        align-items:center;
+        position:relative;
+        color: #0f172a; /* chữ đen */
+        margin-bottom: 2rem;
+    }
+    .hero-banner .display-4{ font-size: clamp(2.2rem, 5vw, 4rem); line-height:1; font-weight:800; letter-spacing: -1px; color:#0f172a !important; }
+    .hero-banner .lead{ color: rgba(15,23,42,0.75) !important; font-size:1.05rem; }
+    .hero-cta .btn{ min-width:160px; padding:0.75rem 1.25rem; border-radius:4px; }
+
+    /* PRODUCTS */
+    .product-card{ background:var(--card-bg); border-radius:10px; overflow:hidden; transition: transform .25s ease, box-shadow .25s ease; }
+    .product-card:hover{ transform: translateY(-6px); box-shadow: 0 12px 30px rgba(15,23,42,0.08); }
+    .product-card .card-img-top{ height:300px; object-fit:cover; display:block; }
+    .product-card .card-body{ padding-top:12px; padding-bottom:16px; }
+    .product-card h5{ margin-bottom:0.5rem; font-size:1rem; }
+    .product-card .price{ color:var(--accent); font-weight:700; }
+    .product-card .detail-link{ font-size:.85rem; text-decoration:none; color:#111827; border-bottom:1px solid transparent; }
+    .product-card .detail-link:hover{ color:var(--accent); border-bottom-color:var(--accent); }
+
+    /* BADGES */
+    .badge-custom{ position:absolute; top:10px; left:10px; z-index:10; font-weight:600; border-radius:4px; padding:6px 8px; }
+
+    /* SIDEBAR */
+    aside.sticky-aside{ position:sticky; top:96px; align-self:start; }
+    .membership-card { border-radius:8px; box-shadow: 0 8px 18px rgba(15,23,42,0.04); }
+
+    /* FOOTER */
+    footer{ background:#0b1220; color: #e6eef8; }
+
+    @media (max-width:992px){
+      .hero-banner{ height:50vh; padding:2.5rem 0; }
+      .product-card .card-img-top{ height:220px; }
+      aside.sticky-aside{ position:static; margin-top:1.5rem; }
+    }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html" style="letter-spacing: 2px;">
+      <img src="images/logo.png" alt="FashionStudio" style="height:36px; margin-right:10px;">
+      FASHION<span class="text-danger">STUDIO</span>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto fw-semibold">
+        <li class="nav-item"><a class="nav-link" href="index.html">Trang chủ</a></li>
+        <li class="nav-item"><a class="nav-link" href="product-list.html">Bộ sưu tập</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Liên hệ</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+    <!-- Hero banner: chữ đen trên nền nhạt -->
+    <section class="hero-banner position-relative">
+       <div class="container" style="z-index:2;">
+         <div class="row">
+           <div class="col-lg-6 py-5">
+             <small class="text-uppercase text-muted">New arrivals 2026</small>
+             <h1 class="display-4 fw-bold mt-3">Phong cách tạo nên sự khác biệt</h1>
+             <p class="lead text-secondary">Khám phá bộ sưu tập hè mới nhất với những thiết kế tối giản.</p>
+             <a class="btn btn-dark btn-lg mt-3 rounded-0 fw-bold" href="product-list.html">Mua ngay</a>
+           </div>
+         </div>
+       </div>
+     </section>
+
+    <div class="container my-5">
+        <div class="row px-1">
+            
+            <main class="col-lg-9">
+                <div class="d-flex justify-content-between align-items-end mb-4 border-bottom pb-2">
+                    <h2 class="h4 text-uppercase mb-0">Sản phẩm nổi bật</h2>
+                    <span class="text-muted fst-italic small">Đang hiển thị 3 sản phẩm</span>
+                </div>
+                
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card border-0 rounded-0 product-card position-relative shadow-sm h-100">
+                            <span class="badge bg-dark badge-custom rounded-0">NEW</span>
+                            <img src="./images/ao-so-mi.jpg" class="card-img-top rounded-0" alt="Áo sơ mi">
+                            <div class="card-body px-0">
+                                <p class="text-muted small mb-1 text-uppercase">Áo Nữ</p>
+                                <h5 class="card-title h6 fw-bold">Áo Sơ Mi Lụa</h5>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <span class="text-danger fw-bold">850.000đ</span>
+                                    <a href="product-detail.html?id=ao-so-mi" class="detail-link small fw-bold">Chi tiết</a>
+                                 </div>
+                             </div>
+                         </div>
+                     </div>
+
+                    <div class="col-md-4">
+                        <div class="card border-0 rounded-0 product-card shadow-sm h-100">
+                            <img src="./images/vay-nu.jpg" class="card-img-top rounded-0" alt="Váy Nữ">
+                            <div class="card-body px-0">
+                                <p class="text-muted small mb-1 text-uppercase">Thời trang nữ</p>
+                                <h5 class="card-title h6 fw-bold">Váy Maxi Mùa Hè</h5>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <span class="text-danger fw-bold">1.200.000đ</span>
+                                    <a href="product-detail.html?id=vay-nu" class="detail-link small fw-bold">Chi tiết</a>
+                                 </div>
+                             </div>
+                         </div>
+                     </div>
+
+                    <div class="col-md-4">
+                        <div class="card border-0 rounded-0 product-card position-relative shadow-sm h-100">
+                            <span class="badge bg-danger badge-custom rounded-0">-20%</span>
+                            <img src="./images/quan-jeans.jpg" class="card-img-top rounded-0" alt="Quần Jeans">
+                            <div class="card-body px-0">
+                                <p class="text-muted small mb-1 text-uppercase">Denim</p>
+                                <h5 class="card-title h6 fw-bold">Quần Jeans Slim-fit</h5>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <span class="text-danger fw-bold">690.000đ</span>
+                                    <a href="product-detail.html?id=quan-jeans" class="detail-link small fw-bold">Chi tiết</a>
+                                 </div>
+                             </div>
+                         </div>
+                     </div>
+                 </div>
+             </main>
+
+            <aside class="col-lg-3 mt-5 mt-lg-0 sticky-aside">
+                <div class="p-3 bg-white border-start border-4 border-dark mb-4">
+                    <h5 class="fw-bold mb-3">XU HƯỚNG</h5>
+                    <p class="small text-muted">Cập nhật những xu hướng thời trang mới nhất từ các sàn diễn quốc tế.</p>
+                    <ul class="list-unstyled mt-3">
+                        <li class="mb-2"><a href="#" class="text-dark text-decoration-none small">#Instagram Fashion</a></li>
+                        <li class="mb-2"><a href="#" class="text-dark text-decoration-none small">#TikTok Lookbook</a></li>
+                    </ul>
+                </div>
+
+                <div class="p-4 bg-light text-center border">
+                    <p class="text-danger fw-bold mb-1 small">MEMBERSHIP</p>
+                    <h5 class="fw-bold mb-3">Giảm 10% đơn đầu tiên</h5>
+                    <p class="small text-muted mb-4">Đăng ký thành viên để nhận ưu đãi đặc quyền.</p>
+                    <button class="btn btn-dark w-100 rounded-0 fw-bold py-2">ĐĂNG KÝ</button>
+                </div>
+            </aside>
+
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-5">
+        <div class="container">
+            <p class="mb-1 fw-bold" style="letter-spacing: 1px;">&copy; 2026 FASHION STUDIO - PHÙNG NGỌC NHƯ</p>
+            <p class="text-secondary small mb-0">Thực hành Lập trình Web</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
